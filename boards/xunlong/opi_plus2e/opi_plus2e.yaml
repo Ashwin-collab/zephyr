@@ -1,0 +1,9 @@
+identifier: opi_plus2e/sun8i_h3
+name: Xunlong Orange Pi Plus 2E
+type: mcu
+arch: arm
+ram: 2097152
+toolchain:
+  - zephyr
+supported:
+  - uart

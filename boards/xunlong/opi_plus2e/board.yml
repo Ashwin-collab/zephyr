@@ -1,0 +1,6 @@
+board:
+  name: opi_plus2e
+  full_name: Orange Pi Plus 2E
+  vendor: xunlong
+  socs:
+    - name: sun8i_h3
